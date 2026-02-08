@@ -5,7 +5,7 @@ import { AuthModule } from './auth/auth.module';
 @Module({
   imports: [
     MongooseModule.forRoot(
-      'mongodb+srv://Admin:Admin0202@cluster0.5cua0xk.mongodb.net/nest?retryWrites=true&w=majority&appName=Cluster0',
+      '',
     ),
     AuthModule,
   ],
